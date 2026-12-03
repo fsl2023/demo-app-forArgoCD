@@ -50,7 +50,7 @@ pipeline {
                         mkdir -p gitops
                         cd gitops
 
-                        git clone https://github.com/fsl2023/demo-app-forArgoCD.git .
+                        git clone https://github.com/fsl2023/argocd-labs.git .
 
                         sed -i "s|image: .*|image: $IMAGE:$TAG|" \
                           nginx/deployment.yaml
